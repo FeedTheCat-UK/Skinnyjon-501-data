@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-10-22T15:57Z",
+ "built": "2026-12-02T08:42Z",
  "seasons": "All",
  "leagues": [
   "Premier League",
@@ -10,7 +10,7 @@
   "Ligue 1"
  ],
  "coverage": "Career league stats from Wikipedia: Premier League (since 1992/93), LaLiga, Serie A, Bundesliga and Ligue 1 (league matches only), plus senior international caps and goals.",
- "players": 39870,
+ "players": 39995,
  "categories": 90,
  "source": "English Wikipedia (CC BY-SA 4.0)"
 }

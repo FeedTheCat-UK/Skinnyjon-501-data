@@ -113,6 +113,12 @@ def infobox(x):
     if not m:
         return None
     p = split_params(template_body(x, m.start()))
+    # Wikipedia renamed national_team1/national_caps1/... (was nationalteam1/nationalcaps1/...) in late 2026;
+    # accept both spellings.
+    for k in list(p):
+        m2 = re.match(r'national_(team|years|caps|goals)(\d+)$', k)
+        if m2 and 'national%s%s' % m2.groups() not in p:
+            p['national%s%s' % m2.groups()] = p[k]
     rec = {'name': plain(p.get('name', '')), 'birth': None, 'clubs': [], 'intl': []}
     bd = p.get('birth_date', '') + ' ' + p.get('birth date', '')
     bm = re.search(r'(1[89]\d\d|20[0-2]\d)', bd)

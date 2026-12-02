@@ -8,7 +8,7 @@ multistream dump, without saving the 27 GB dump itself.
 import bz2, gzip, json, os, re, subprocess, sys
 
 URL = 'https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream.xml.bz2'
-SIZE = 26917225724
+SIZE = 27019419473
 HERE = os.path.dirname(os.path.abspath(__file__))
 NCHUNK = 40
 
